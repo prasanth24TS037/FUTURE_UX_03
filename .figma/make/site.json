@@ -1,0 +1,10 @@
+{
+  "description": "Manage leads, sales pipelines, client relationships, follow-ups, and revenue analytics in one streamlined CRM for digital agencies and B2B service businesses.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
